@@ -1,0 +1,285 @@
+/* GERAL E TIPOGRAFIA - DESIGN MODERNO E CLEAN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    background: #0f0f0f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER & NAVIGATION - CORRIGIDO E ALINHADO */
+header {
+    width: 100%;
+    padding: 20px 0;
+    background-color: rgba(15, 15, 15, 0.95);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.lis_nav {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    font-size: 17px;
+    margin: 0;
+    padding: 0;
+}
+
+.lis_nav li {
+    color: white;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.8;
+    position: relative;
+    padding: 8px 0;
+}
+
+.lis_nav li::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #6C63FF, #FF6584);
+    transition: width 0.3s ease;
+}
+
+.lis_nav li:hover {
+    color: #6C63FF;
+    opacity: 1;
+    font-weight: 600;
+}
+
+.lis_nav li:hover::after {
+    width: 100%;
+}
+
+/* CONTEÚDO PRINCIPAL (Home_inicial) - DESIGN ELEGANTE */
+.Home_inicial {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 80px;
+    
+    /* GRADIENTE MODERNO E SUAVE */
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 50%, #16213e 100%);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito de partículas sutil */
+.Home_inicial::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(108, 99, 255, 0.1) 0px, transparent 2px),
+        radial-gradient(circle at 80% 70%, rgba(255, 101, 132, 0.1) 0px, transparent 2px);
+    background-size: 60px 60px;
+    z-index: 0;
+    animation: float 20s infinite linear;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) translateX(0px); }
+    50% { transform: translateY(-20px) translateX(20px); }
+    100% { transform: translateY(0px) translateX(0px); }
+}
+
+.Home_inicial > * {
+    position: relative;
+    z-index: 1;
+}
+
+.Home_inicial p {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 50px;
+    line-height: 1.7;
+    max-width: 800px;
+    color: rgba(255, 255, 255, 0.8);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.Home_inicial p span.title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 25px;
+    background: linear-gradient(135deg, #6C63FF, #FF6584);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    line-height: 1.2;
+}
+
+.Home_inicial p span.highlight {
+    color: #6C63FF;
+    font-weight: 600;
+}
+
+/* BOTÃO JOGAR - DESIGN MODERNO */
+.jogar {
+    padding: 20px 60px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(135deg, #6C63FF, #FF6584);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(108, 99, 255, 0.4);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-top: 20px;
+}
+
+.jogar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.7s;
+    z-index: -1;
+}
+
+.jogar:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(108, 99, 255, 0.6);
+}
+
+.jogar:hover::before {
+    left: 100%;
+}
+
+/* FOOTER - DESIGN MINIMALISTA */
+.foter_home {
+    background-color: #0a0a0a;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 25px 0;
+    text-align: center;
+    font-size: 14px;
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: auto;
+}
+
+.foter_home p {
+    margin: 0 0 10px 0;
+}
+
+.foter_home ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.foter_home li {
+    cursor: pointer;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.foter_home li:hover {
+    color: #6C63FF;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 0;
+    }
+    
+    .lis_nav {
+        gap: 40px;
+        font-size: 16px;
+    }
+    
+    .Home_inicial {
+        padding: 100px 20px 60px;
+    }
+    
+    .Home_inicial p {
+        font-size: 1.2rem;
+    }
+    
+    .Home_inicial p span.title {
+        font-size: 2.8rem;
+    }
+    
+    .jogar {
+        padding: 18px 50px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .lis_nav {
+        gap: 30px;
+        font-size: 15px;
+    }
+    
+    .Home_inicial p {
+        font-size: 1.1rem;
+    }
+    
+    .Home_inicial p span.title {
+        font-size: 2.2rem;
+    }
+    
+    .jogar {
+        padding: 16px 40px;
+        font-size: 1rem;
+    }
+    
+    .foter_home ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
